@@ -1,0 +1,4 @@
+# Check the players' items for damage every N seconds and repair what is damaged.
+repair-interval = 1
+# Also repair items in the ender chest of online players.
+repair-ender-chest = true

@@ -1,0 +1,6 @@
+id = "soulshale-nodurability"
+name = "No durability"
+version = "1.0.0"
+api = "1.0"
+library = "soulshale_nodurability"
+description = "Items never lose durability, and items that are already damaged get repaired."

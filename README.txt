@@ -1,0 +1,1 @@
+Built with mingw (x86_64-pc-windows-gnu). soulshale-abi/src/target.rs was patched so the DLL reports x86_64-pc-windows-msvc (replace the windows-gnu triple in the table). With a normal MSVC toolchain build for x86_64-pc-windows-msvc and delete the [patch] section in Cargo.toml.
